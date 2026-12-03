@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fidel Fun! ፊደል በደስታ · Amharic–English Alphabet Workbook for Kids | AMBKidsJoy</title>
+<title>Fidel Fun! Books 1 &amp; 2 · Amharic–English Workbooks for Kids | AMBKidsJoy</title>
 <meta name="description" content="Fidel Fun! is a bilingual Amharic–English alphabet workbook for children aged 4–7: all 34 fidel letters, their 7 sounds, tracing, games and a certificate. Free sample download.">
 <meta property="og:title" content="Fidel Fun! ፊደል በደስታ · Amharic–English workbook for kids">
 <meta property="og:description" content="Trace, read and write all 34 fidel letters and their 7 sounds. Free 9-page sample.">
@@ -57,6 +57,11 @@
     .hero img { max-width: 300px; margin: 0 auto; display:block; }
     .grid3, .features { grid-template-columns: 1fr; }
   }
+  .qrs { display:grid; grid-template-columns: repeat(4,1fr); gap:16px; }
+  .qrs div { background:#fff; border:2px solid #e6e8ee; border-radius:16px; padding:14px; text-align:center; display:flex; flex-direction:column; gap:4px; align-items:center; }
+  .qrs img { width:150px; height:150px; border:3px solid; border-radius:12px; padding:6px; background:#fff; }
+  .qrs span { color: var(--muted); font-size:.9rem; }
+  @media (max-width: 800px) { .qrs { grid-template-columns: 1fr 1fr; } #book2, #bundle { grid-template-columns: 1fr !important; } #book2 img, #bundle img { max-width: 300px; margin: 0 auto; } }
 </style>
 </head>
 <body>
@@ -72,7 +77,8 @@
       <div class="badges"><span>Ages 4–7</span><span>85 pages</span><span>Lion mascot Anbessa</span><span>Amharic + English</span><span>Printable PDF</span><span>Paperback</span></div>
       <div class="btns">
         <a class="btn free" href="FidelFun_FREE_Sample.pdf" download>⬇ Free 9-page sample <small>· ነጻ ናሙና</small></a>
-        <a class="btn" data-link="payhip" href="#">Get the PDF <small>· $8.99</small></a>
+        <a class="btn" data-link="payhip" href="#">Book 1 PDF <small>· $8.99</small></a>
+        <a class="btn" data-link="bundle" href="#" style="background:#8E5CC9">Books 1 &amp; 2 PDF bundle <small>· $14.99</small></a>
         <a class="btn alt" data-link="amazon_bw" href="#">Paperback on Amazon <small>· $14.99</small></a>
       </div>
     </div>
@@ -100,11 +106,50 @@
   </div>
 </section>
 
+<section style="background:linear-gradient(160deg,#E6F5EC,#E6F0FB)">
+  <div class="wrap" style="display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:center" id="book2">
+    <img src="img/cover2.jpg" alt="Cover of Fidel Fun! Book 2: My First 100 Amharic Words" style="width:100%;border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.18)">
+    <div>
+      <div class="badges"><span style="border-color:#E0453A;color:#E0453A">NEW · Book 2</span><span>Ages 4–8</span><span>100 words</span><span>10 themes</span><span>100 flashcards</span></div>
+      <h2 style="margin-top:8px">Fidel Fun! Book 2 <span class="am">የመጀመሪያ 100 ቃላቶቼ</span></h2>
+      <p class="tag">My First 100 Amharic Words. Look, say, trace, write and play with 100 everyday words in 10 themes, from family and food to animals, school and feelings, including Ethiopian favourites like injera, buna, mesob and kebero.</p>
+      <div class="btns">
+        <a class="btn free" href="FidelFun_Book2_FREE_Sample.pdf" download>⬇ Free 8-page sample <small>· ነጻ ናሙና</small></a>
+        <a class="btn" data-link="payhip2" href="#">Book 2 PDF <small>· $8.99</small></a>
+        <a class="btn alt" data-link="amazon_book2" href="#">Paperback on Amazon <small>· $14.99</small></a>
+      </div>
+      <p class="soon" style="font-size:.92rem;color:#5d6070;margin-top:10px">📦 The Book 2 paperback arrives on Amazon in the next few days.</p>
+    </div>
+  </div>
+  <div class="wrap" style="margin-top:28px">
+    <div class="grid3">
+      <img src="img/b2-inside-trace.jpg" alt="Book 2 picture dictionary and tracing pages">
+      <img src="img/b2-inside-games.jpg" alt="Book 2 game pages">
+      <img src="img/b2-inside-flashcards.jpg" alt="Book 2 flashcards and word journey">
+    </div>
+  </div>
+</section>
+
 <section>
-  <div class="wrap" style="display:flex;gap:24px;align-items:center;flex-wrap:wrap">
-    <img src="img/qr-book-page.svg" alt="QR code to this page" style="width:150px;height:150px;background:#fff;border-radius:12px;padding:6px;border:3px solid #2E9E5B">
-    <div style="flex:1;min-width:240px"><b>Share this page with other families</b> <span class="am">· ለሌሎች ቤተሰቦች ያጋሩ</span><br>
-    Teachers and Sunday schools can print or project this QR code so parents can download the free sample.</div>
+  <div class="wrap" style="display:grid;grid-template-columns:380px 1fr;gap:36px;align-items:center" id="bundle">
+    <img src="img/bundle.jpg" alt="Fidel Fun! Books 1 and 2 bundle" style="width:100%;border-radius:16px;box-shadow:0 12px 30px rgba(0,0,0,.15)">
+    <div>
+      <h2>Best value: Books 1 &amp; 2 bundle <span class="am">ሁለቱም መጻሕፍት</span></h2>
+      <p class="tag">Both printable PDFs together: all 34 fidel letters with their 7 sounds, plus 100 first words with games and flashcards. 156 pages for ages 4–8. Pay once, print as often as you need at home.</p>
+      <div class="btns"><a class="btn" data-link="bundle" href="#" style="background:#8E5CC9;font-size:1.1rem">Get the bundle <small>· $14.99 (save $2.99)</small></a></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Scan with your phone <span class="am">በስልክዎ ይቃኙ</span></h2>
+    <div class="qrs">
+      <div><img src="img/qr-buy-amazon.svg" alt="QR code: buy the paperback on Amazon" style="border-color:#FF9900"><b>Paperback on Amazon</b><span>Opens your country's Amazon store</span></div>
+      <div><img src="img/qr-bundle-pdf.svg" alt="QR code: Books 1 and 2 PDF bundle" style="border-color:#8E5CC9"><b>PDF bundle · $14.99</b><span>Books 1 &amp; 2, instant download</span></div>
+      <div><img src="img/qr-subscribe.svg" alt="QR code: subscribe on YouTube" style="border-color:#E0453A"><b>Subscribe on YouTube</b><span>Free lessons and songs</span></div>
+      <div><img src="img/qr-book-page.svg" alt="QR code to this page" style="border-color:#2E9E5B"><b>Share this page</b><span>Free samples for other families</span></div>
+    </div>
   </div>
 </section>
 
@@ -112,8 +157,11 @@
   <div class="wrap">
     <h2>Where to get it <span class="am">የት ይገኛል?</span></h2>
     <div class="where" id="where">
-      <a data-link="payhip" href="#"><b>PDF download</b><span>Instant download from my shop</span></a>
-      <a data-link="amazon_bw" href="#"><b>Amazon paperback</b><span>Full colour · $14.99 · £12.99 · €14.99</span></a>
+      <a data-link="bundle" href="#"><b>Books 1 &amp; 2 PDF bundle</b><span>$14.99 · best value</span></a>
+      <a data-link="payhip" href="#"><b>Book 1 PDF</b><span>$8.99 · instant download</span></a>
+      <a data-link="payhip2" href="#"><b>Book 2 PDF</b><span>$8.99 · instant download</span></a>
+      <a data-link="amazon_bw" href="#"><b>Book 1 paperback (Amazon)</b><span>Full colour · $14.99 · £12.99 · €14.99</span></a>
+      <a data-link="amazon_book2" href="#"><b>Book 2 paperback (Amazon)</b><span>Full colour · $14.99 · £12.99 · €14.99</span></a>
       <a data-link="amazon_color" href="#"><b>Amazon colour paperback</b><span>Full colour edition</span></a>
       <a data-link="etsy" href="#"><b>Etsy</b><span>Printable PDF</span></a>
       <a data-link="google_play" href="#"><b>Google Play Books</b><span>Read and print on Android</span></a>
@@ -162,7 +210,10 @@
 <script>
   // ▼ Paste your store links here once each listing is live. Empty links are hidden automatically.
   const LINKS = {
-    payhip:       "",   // e.g. https://payhip.com/b/XXXX
+    payhip:       "https://payhip.com/b/WT3tJ",   // Book 1 PDF
+    payhip2:      "https://payhip.com/b/q0Sxv",   // Book 2 PDF
+    bundle:       "https://payhip.com/b/SXONh",   // Books 1 & 2 PDF bundle
+    amazon_book2: "",   // ← paste Book 2's Amazon link here when it is live
     amazon_bw:    "https://muler-21.github.io/AMBKidsJoy/buy/",   // redirects to the right Amazon store
     amazon_color: "",
     etsy:         "",
@@ -174,6 +225,10 @@
     var url = LINKS[el.getAttribute('data-link')];
     if (url) { el.href = url; el.target = "_blank"; el.rel = "noopener"; }
     else { el.style.display = "none"; }
+  });
+  if (LINKS.amazon_book2) document.querySelectorAll('.soon').forEach(function (el) { el.style.display = "none"; });
+  document.querySelectorAll('[data-link]').forEach(function (el) {
+    el.setAttribute('data-goatcounter-click', 'book-' + el.getAttribute('data-link'));
   });
 </script>
 <script data-goatcounter="https://ambkidsjoy.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
